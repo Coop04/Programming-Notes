@@ -1,6 +1,7 @@
 # BroCode Programs
 
-## Java
+<details>
+<summary>📁 <b>Java</b> (54 programs)</summary>
 
 1. [Main](Java/BroCode/_1_main.java)
 2. [Variables](Java/BroCode/_2_variables.java)
@@ -57,7 +58,10 @@
 53. [Runtime Polymorphism](Java/BroCode/_53_runtime_polymorphism.java)
 54. [Getters and Setters](Java/BroCode/_54_getters_setters.java)
 
-## Python
+</details>
+
+<details>
+<summary>📁 <b>Python</b> (51 programs)</summary>
 
 1. [Hello World](Python/BroCode/01-HelloWorld.py)
 2. [Variables](Python/BroCode/02-Variables.py)
@@ -111,7 +115,10 @@
 50. [Bitwise XOR](Python/BroCode/50-BitwiseXOR.py)
 51. [Bitwise Shift](Python/BroCode/51-BitwiseShift.py)
 
-## PHP
+</details>
+
+<details>
+<summary>📁 <b>PHP</b> (36 programs)</summary>
 
 1. [Variables](PHP/BroCode/1_variable.php)
 2. [Operators](PHP/BroCode/2_operators.php)
@@ -150,7 +157,10 @@
 35. [Data Retrieval](PHP/BroCode/35_data_retrive.php)
 36. [Registration Form](PHP/BroCode/36_reg_form.php)
 
-## SQL
+</details>
+
+<details>
+<summary>📁 <b>SQL</b> (26 programs)</summary>
 
 1. [Database](SQL/BroCode/1_database.sql)
 2. [Tables](SQL/BroCode/2_table.sql)
@@ -178,3 +188,5 @@
 24. [Indexes](SQL/BroCode/24_indices.sql)
 25. [Subqueries](SQL/BroCode/25_sub_query.sql)
 26. [Group By](SQL/BroCode/26_group_by.sql)
+
+</details>
