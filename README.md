@@ -58,6 +58,51 @@
 53. [Runtime Polymorphism](Java/BroCode/_53_runtime_polymorphism.java)
 54. [Getters and Setters](Java/BroCode/_54_getters_setters.java)
 
+<blockquote>
+<details>
+<summary>📁 <b>Others</b> (36 files)</summary>
+
+- [_40_car.java](Java/BroCode/_40_car.java)
+- [_41_student.java](Java/BroCode/_41_student.java)
+- [_42_user.java](Java/BroCode/_42_user.java)
+- [_43_car.java](Java/BroCode/_43_car.java)
+- [_44_friend.java](Java/BroCode/_44_friend.java)
+- [_46_animal.java](Java/BroCode/_46_animal.java)
+- [_46_cat.java](Java/BroCode/_46_cat.java)
+- [_46_dog.java](Java/BroCode/_46_dog.java)
+- [_46_organism.java](Java/BroCode/_46_organism.java)
+- [_47_employee.java](Java/BroCode/_47_employee.java)
+- [_47_person.java](Java/BroCode/_47_person.java)
+- [_47_student.java](Java/BroCode/_47_student.java)
+- [_48_animal.java](Java/BroCode/_48_animal.java)
+- [_48_cat.java](Java/BroCode/_48_cat.java)
+- [_48_dog.java](Java/BroCode/_48_dog.java)
+- [_48_fish.java](Java/BroCode/_48_fish.java)
+- [_50_circle.java](Java/BroCode/_50_circle.java)
+- [_50_rectangle.java](Java/BroCode/_50_rectangle.java)
+- [_50_shape.java](Java/BroCode/_50_shape.java)
+- [_50_triangle.java](Java/BroCode/_50_triangle.java)
+- [_51_fish.java](Java/BroCode/_51_fish.java)
+- [_51_hawk.java](Java/BroCode/_51_hawk.java)
+- [_51_predator.java](Java/BroCode/_51_predator.java)
+- [_51_prey.java](Java/BroCode/_51_prey.java)
+- [_51_rabbit.java](Java/BroCode/_51_rabbit.java)
+- [_52_bike.java](Java/BroCode/_52_bike.java)
+- [_52_boat.java](Java/BroCode/_52_boat.java)
+- [_52_car.java](Java/BroCode/_52_car.java)
+- [_52_vehicle.java](Java/BroCode/_52_vehicle.java)
+- [_53_animal.java](Java/BroCode/_53_animal.java)
+- [_53_cat.java](Java/BroCode/_53_cat.java)
+- [_53_dog.java](Java/BroCode/_53_dog.java)
+- [_54_car.java](Java/BroCode/_54_car.java)
+- [ConversionCheatSheet.java](Java/BroCode/ConversionCheatSheet.java)
+- [_xx_date_time.java](Java/BroCode/_xx_date_time.java)
+- [_xx_hashmap.java](Java/BroCode/_xx_hashmap.java)
+
+</details>
+
+</blockquote>
+
 </details>
 
 <details>
@@ -92,9 +137,9 @@
 27. [\*\*kwargs](Python/BroCode/27-Kwargs.py)
 28. [Format Method](Python/BroCode/28-FormatMethod.py), [Number Formatting](Python/BroCode/28-NumFormatting.py)
 29. [Random Module](Python/BroCode/29-RandomModule.py)
-30. [Exception Handling](Python/BroCode/30-ExceptionHandling.py)
+30. [Exception Handling](Python/BroCode/30-ExceptionHandling.py) · [Notebook](Python/BroCode/30-ExceptionHandling.ipynb)
 31. [File Detection](Python/BroCode/31-FileDetection.py)
-32. [File Reading](Python/BroCode/32-FileRead.py)
+32. [File Reading](Python/BroCode/32-FileRead.py) · [Notebook](Python/BroCode/32-FileOps.ipynb)
 33. [File Writing](Python/BroCode/33-FileWrite.py)
 34. [File Copy](Python/BroCode/34-FileCopy.py)
 35. [File Move](Python/BroCode/35-FileMove.py)
@@ -102,8 +147,8 @@
 37. [Modules](Python/BroCode/37-Module.py)
 38. [Rock Paper Scissors](Python/BroCode/38-RockPaperScissors.py)
 39. [Quiz Game](Python/BroCode/39-QuizGame.py)
-40. [OOP](Python/BroCode/40-OOP.py)
-41. [Inheritance](Python/BroCode/41-Inheritance.py)
+40. [OOP](Python/BroCode/40-OOP.py) · [Notebook](Python/BroCode/40-OOP.ipynb)
+41. [Inheritance](Python/BroCode/41-Inheritance.py) · [Notebook](Python/BroCode/41-Inheritance.ipynb)
 42. [Multilevel Inheritance](Python/BroCode/42-MultilevelInheritancer.py)
 43. [Multiple Inheritance](Python/BroCode/43-MultipleInheritance.py)
 44. [Method Overriding](Python/BroCode/44-MethodOverriding.py)
